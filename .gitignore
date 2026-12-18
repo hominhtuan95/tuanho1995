@@ -1,0 +1,7 @@
+**/private.pem
+**/bin/
+**/obj/
+publish/
+
+private.pem
+*.key
